@@ -60,7 +60,7 @@ Todos los endpoints requieren el siguiente header:
 - Una póliza individual solo puede tener 1 riesgo.
 - No se puede renovar una póliza cancelada.
 - La cancelación de una póliza cancela todos sus riesgos.
-- Solo las pólizas colectivas pueden pueden tener múltiples riesgos.
+- Solo las pólizas colectivas pueden tener múltiples riesgos.
 
 ---
 
