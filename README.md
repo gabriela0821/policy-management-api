@@ -2,7 +2,7 @@
 
 ## Módulo 2 – Prueba Técnica Práctica
 
-Este repositorio contiene la implementación del Módulo 2. El proyecto expone una API REST para la gestión de pólizas y riesgos, aplicando arquitectura hexagonal (Clean Architecture), reglas de negocio definidas y un mock externo para registro de eventos al CORE.
+Este repositorio contiene la implementación del Módulo 2. El proyecto expone una API REST para la gestión de pólizas y riesgos, aplicando arquitectura hexagonal con principios de Clean Architecture, reglas de negocio definidas y un mock externo para registro de eventos al CORE.
 
 > **Nota:** Esta implementación corresponde a un monolito con arquitectura hexagonal, coherente con los principios planteados en el Módulo 1. En un entorno de producción, cada servicio se desplegaría de forma independiente siguiendo la arquitectura de microservicios descrita.
 
